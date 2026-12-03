@@ -54,14 +54,14 @@ export default function Hero() {
 
           <div className="flex flex-wrap gap-4 mt-8">
             {/* <a
-              href="https://drive.google.com/file/d/1pntuGCnXwSsZrmeqnzAblCI_sWGf1HrW/view?usp=sharing"
+              href="https://drive.google.com/file/d/1ZRpiXVaDriYCwUxfC2r_el_9Oi5L-EnV/view?usp=sharing"
               target="_blank"
               className="btn btn-success"
             >
               Download Resume
             </a> */}
             <a
-            href="https://drive.google.com/file/d/1pntuGCnXwSsZrmeqnzAblCI_sWGf1HrW/view?usp=sharing"
+            href="https://drive.google.com/file/d/1ZRpiXVaDriYCwUxfC2r_el_9Oi5L-EnV/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
            className="btn btn-success hover:scale-105 hover:shadow-lg hover:shadow-green-500/30 transition-all duration-300"
